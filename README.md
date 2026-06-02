@@ -1,6 +1,6 @@
 # My Favorites
 
-我喜欢的、由别人创作的优秀项目收藏。包括 Skill 和 CLI 两类，每个都经过筛选。
+我喜欢的、由别人创作的优秀项目收藏。包括 Skill、CLI 和 Others 三类，每个都经过筛选。
 
 ---
 
@@ -18,6 +18,14 @@
 | 名称 | 作用 | 仓库或下载地址 | 收录时间 |
 |------|------|---------------|---------|
 | Lark CLI | 飞书/Lark 开放平台命令行工具，包含 19 个 AI Agent Skills，涵盖日历、消息、文档、云盘、多维表格、表格、任务、Wiki、联系人、邮件、会议等 11 个业务领域，200+ 命令 | [github.com/larksuite/cli](https://github.com/larksuite/cli) | 2026-03-28 |
+
+---
+
+## Others
+
+| 名称 | 作用 | 仓库或下载地址 | 收录时间 |
+|------|------|---------------|---------|
+| TencentDB Agent Memory | AI Agent 本地长期记忆方案，通过 4 层渐进式管道实现全本地化长期记忆，零外部 API 依赖 | [github.com/Tencent/TencentDB-Agent-Memory](https://github.com/Tencent/TencentDB-Agent-Memory) | 2026-06-02 |
 
 ---
 
