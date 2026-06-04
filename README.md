@@ -19,6 +19,7 @@
 | 名称 | 作用 | 仓库或下载地址 | 收录时间 |
 |------|------|---------------|---------|
 | Lark CLI | 飞书/Lark 开放平台命令行工具，包含 19 个 AI Agent Skills，涵盖日历、消息、文档、云盘、多维表格、表格、任务、Wiki、联系人、邮件、会议等 11 个业务领域，200+ 命令 | [github.com/larksuite/cli](https://github.com/larksuite/cli) | 2026-03-28 |
+| 即梦 CLI | 即梦 AI 命令行工具，支持通过命令行调用即梦 AI 的图像生成能力 | [jimeng.jianying.com](https://jimeng.jianying.com/ai-tool/install) | 2026-06-05 |
 
 ---
 
