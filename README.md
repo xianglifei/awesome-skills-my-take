@@ -12,6 +12,7 @@
 | 知乎技能集 | 知乎开放平台官方技能，包含全网搜索、站内搜索、热榜、知答、深度研究等 5 个技能，覆盖信息检索与内容分析 | [developer.zhihu.com](https://developer.zhihu.com/) | 2026-06-02 |
 | 腾讯文档 Skill | 腾讯文档开放平台官方技能，支持通过 AI Agent 操作腾讯文档，实现文档创建、编辑与管理 | [docs.qq.com](https://docs.qq.com/scenario/open-claw.html?nlc=1) | 2026-06-02 |
 | 高德个人地图 | 高德地图官方技能，支持通过 AI Agent 创建和管理个人地图，实现标记点管理与个性化地图定制 | [github.com/amap-demo/amap-sdk-skills](https://github.com/amap-demo/amap-sdk-skills/tree/main/personal-map) | 2026-06-05 |
+| 腾讯地图 Skill | 腾讯地图官方技能，支持通过 AI Agent 调用腾讯地图 Web API，实现地图展示、定位、路线规划等能力 | [lbs.qq.com](https://lbs.qq.com/webApi/Skills/Map-Skills/overview) | 2026-06-06 |
 
 ---
 
